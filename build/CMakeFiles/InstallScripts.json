@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/toot/Dev/cxx/cxx_design_patterns/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
