@@ -150,7 +150,7 @@ namespace
 
 } // namespace
 
-int main(int argc, char* argv[])
+int main(int argc, const char* argv[])
 {
     const std::string              regex_pattern = "^\\w+([-+.']\\w+)*@\\w+([-.]\\w+)*\\.\\w+([-.]\\w+)*$";
     const std::vector<std::string> old_passwords = { "abc123", "123456", "hello" };

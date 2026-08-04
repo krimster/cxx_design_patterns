@@ -15,3 +15,5 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 ## behavioral 
 add_executable(chainOfResponsability src/behavioral/chain_of_responsability.cpp)
 add_executable(commandPattern src/behavioral/command_pattern.cpp)
+add_executable(mediatorPattern src/behavioral/mediator_pattern.cpp)
+

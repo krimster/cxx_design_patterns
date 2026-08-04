@@ -10,5 +10,11 @@
   "command": "/usr/bin/g++ -g -std=c++20 -fmodules-ts -fmodule-mapper=CMakeFiles/commandPattern.dir/src/behavioral/command_pattern.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/commandPattern.dir/src/behavioral/command_pattern.cpp.o -c /home/toot/Dev/cxx/cxx_design_patterns/src/behavioral/command_pattern.cpp",
   "file": "/home/toot/Dev/cxx/cxx_design_patterns/src/behavioral/command_pattern.cpp",
   "output": "/home/toot/Dev/cxx/cxx_design_patterns/build/CMakeFiles/commandPattern.dir/src/behavioral/command_pattern.cpp.o"
+},
+{
+  "directory": "/home/toot/Dev/cxx/cxx_design_patterns/build",
+  "command": "/usr/bin/g++ -g -std=c++20 -fmodules-ts -fmodule-mapper=CMakeFiles/mediatorPattern.dir/src/behavioral/mediator_pattern.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/mediatorPattern.dir/src/behavioral/mediator_pattern.cpp.o -c /home/toot/Dev/cxx/cxx_design_patterns/src/behavioral/mediator_pattern.cpp",
+  "file": "/home/toot/Dev/cxx/cxx_design_patterns/src/behavioral/mediator_pattern.cpp",
+  "output": "/home/toot/Dev/cxx/cxx_design_patterns/build/CMakeFiles/mediatorPattern.dir/src/behavioral/mediator_pattern.cpp.o"
 }
 ]

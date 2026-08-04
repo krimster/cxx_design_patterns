@@ -45,8 +45,15 @@ namespace
     class command
     {
     public:
-        virtual ~command()     = default;
-        virtual void execute() = 0;
+        command()                              = default;
+        virtual ~command()                     = default;
+
+        command(const command&)                = default;
+        command& operator=(const command&)     = default;
+        command(command&&) noexcept            = default;
+        command& operator=(command&&) noexcept = default;
+
+        virtual void execute()                 = 0;
     };
 
     class button
@@ -68,7 +75,7 @@ namespace
     {
     public:
         add_shape_command(std::shared_ptr<canvas> canvas, std::string shape)
-            : canvas_(canvas)
+            : canvas_(std::move(canvas))
             , shape_(std::move(shape)) { };
 
         void execute() override
@@ -85,7 +92,7 @@ namespace
     {
     public:
         explicit clear_command(std::shared_ptr<canvas> canvas)
-            : canvas_(canvas) { };
+            : canvas_(std::move(canvas)) { };
 
         void execute() override
         {
@@ -108,7 +115,7 @@ namespace
 
 } // namespace
 
-int main(int argc, const char* argv[])
+int main([[maybe_unused]] int argc, [[maybe_unused]] const char* argv[])
 {
     const auto canvas_ptr          = std::make_shared<canvas>();
 
